@@ -1,0 +1,221 @@
+* {
+  padding: 0;
+  margin: 0;
+  color: white;
+}
+/*Bookify*/
+body {
+  font-family: sans-serif;
+}
+.heading {
+  width: 100%px;
+  height: 50px;
+  background-color: rgb(245, 245, 245);
+  color: rgb(41, 41, 41);
+  box-shadow: rgba(50, 50, 93, 0.25) 0px 30px 60px -12px inset,
+    rgba(0, 0, 0, 0.3) 0px 18px 36px -18px inset;
+  background: local;
+  background-color: rgb(17, 15, 31);
+}
+.heading2 {
+  background: local;
+  background-color: rgb(17, 15, 31);
+}
+/* Background glow effect */
+body::before {
+  content: "";
+  position: absolute;
+  inset: 40% -60% 0 -60%;
+  opacity: 0.3;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    #00f,
+    #0ff,
+    rgb(110, 29, 110),
+    rgb(25, 25, 110)
+  );
+  filter: blur(100px);
+}
+
+body {
+  background-color: #000814;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+/* Navbar Container */
+nav.heading2 {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px 0;
+}
+
+nav.heading2 ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+nav.heading2 ul li button {
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  position: relative;
+  padding: 8px 16px;
+  transition: color 0.3s ease;
+}
+
+nav.heading2 ul li button:hover {
+  color: #0ff;
+}
+
+/* Hover underline effect */
+nav.heading2 ul li button::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  height: 3px;
+  width: 100%;
+  background: linear-gradient(90deg, red, violet);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+nav.heading2 ul li button:hover::after {
+  transform: scaleX(1);
+}
+.h1 {
+  text-align: center;
+}
+.Summa {
+  background: linear-gradient(
+    90deg,
+    #00f,
+    rgb(41, 41, 41),
+    rgb(110, 29, 110),
+    rgb(25, 25, 110)
+  );
+}
+.about1 {
+  margin-top: 65px;
+}
+h2 {
+  font-size: 30px;
+  font-weight: 600;
+  margin-top: 20px;
+  margin-left: 20px;
+}
+h3 {
+  font-size: 25px;
+  font-weight: 600;
+  margin-top: 20px;
+  margin: 20px;
+}
+p {
+  font-size: 20px;
+  font-weight: 600;
+  margin-top: 20px;
+  margin: 20px;
+}
+.finish {
+  background: local;
+  background-color: rgb(17, 15, 31);
+  color: white;
+  width: 99%;
+  height: 250px;
+  border-style: solid;
+  border-color: black;
+  border-width: 4px;
+}
+.head {
+  margin-left: 20px;
+}
+/* Social Media */
+body {
+  display: block;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #e0e0e0;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  display: flex;
+  gap: 30px;
+  margin-left: 20px;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  position: relative;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.icon span {
+  width: 60px;
+  height: 60px;
+  background: rgb(19, 11, 11);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+  overflow: hidden;
+}
+
+.icon span img {
+  width: 32px;
+  height: 32px;
+  object-fit: contain;
+}
+
+.tooltip {
+  position: absolute;
+  top: -30px;
+  background: #333;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: 0.3s;
+  pointer-events: none;
+}
+
+.icon:hover .tooltip {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Optional individual color rings (if needed) */
+.facebook span {
+  border: 2px solid #000000;
+}
+.youtube span {
+  border: 2px solid #000000;
+}
+.instagram span {
+  border: 2px solid #000000;
+}
+.x span {
+  border: 2px solid #000000;
+}
